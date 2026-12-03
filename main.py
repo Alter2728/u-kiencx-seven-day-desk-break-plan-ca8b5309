@@ -13,6 +13,7 @@ Day 7 Breathing reset (4 min): box breathing 4-4-4-4 x6 rounds, then shoulder dr
 
 
 def main() -> None:
+    # Gate: the whole seven-day plan must fit in 1000 characters.
     if not 1 <= len(TEXT) <= 1000 or not TEXT.strip():
         raise ValueError("entry must be 1 to 1000 characters")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
